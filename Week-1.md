@@ -87,7 +87,7 @@ Hieronder staan de bevindingen die ik even wil uitlichten: <br>
 ### Moodboard kids UI/UX
 ![kids-UI-moodboard](https://github.com/TristanVarewijck/eindopdracht-minor/blob/main/assets/readme/research-doelgroep-moodboard.png)
 
-Hierboven zie je een moodboard die meerdere onderzoeks punten van hierboven aankaart (niet allemaal hoor) zoals; De primaire kleuren, De vele plaatjes, Grote mascottes, weinig text met grote iconen en de makkelijke UI met veel "1 klik interacties" 
+Hierboven zie je een moodboard die meerdere onderzoeks punten van hierboven aankaart (niet allemaal hoor) zoals; De primaire kleuren, De vele plaatjes, Grote mascottes, weinig text met grote iconen, de makkelijke UI met veel "1 klik interacties" en de vele elementen die uit de natuur komen.  
 
 ## Chatbot Tech
 Deze bevindingen komen uit de cursus over de chatbot van deze week. 
