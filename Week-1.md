@@ -65,10 +65,24 @@ https://www.smashingmagazine.com/2015/08/designing-web-interfaces-for-kids/ <br>
 https://uxstudioteam.com/ux-blog/design-for-kids/ <br>
 https://uxplanet.org/10-things-to-consider-when-designing-for-children-ad40f751df73 <br>
 
-Hieronder staan de bevindingen die ik even wil uitlichten:
-
-* Example 1
-* Example 2
+Hieronder staan de bevindingen die ik even wil uitlichten: <br>
+1. “To help them successfully use an interface, designs should display clear, specific instructions, leveraging kids’ mental models and prior knowledge.” 
+2. “kids generally prefer bold, primary colors and high contrasts in the range of two to three years old. High colors are easy to catch and retain the interest of a child for long periods. Although color choice is a primary influence in the design of every site, it is particularly important when designing a website for children, as colors have a tremendous effect on the young minds of children.”	 
+3. “Large, animated, speaking characters are a fascinating and captivating way to grab and hold a child’s attention” 
+4. “More images, less text” 
+5. Main niches where design for children is applicable:
+    - Software, video, audio: 44.38%
+    - Internet communication: 22.08%
+    - Video games: 13.67%
+6. “A friendly digital helper is a good idea in digital products for children. Designing a virtual helper, cool and cute character that will help children to navigate through the product, can make the user experience smoother and more interactive.” 
+7. “So, if the people you’re designing for can’t read or decode a language, what do they resort to? They use the tools at hand and make meaning through icons and images.” 
+8. “Use voice over sound for young kids” 
+9. “Storytelling helps kids understand” 
+10. “Although, at this age, children typically know how to read, don’t rely on [copy.](https://uxstudioteam.com/ux-blog/ux-copywriting/) They can but they don’t like to. They ignore written instructions and will read explanations only if nothing else helps. Try to limit writing and avoid content-heavy interfaces. They still have a very limited vocabulary. Plain, simple language will do. Avoid not only complicated words but unfamiliar foreign ones and slang as well. Use those a child would.” 
+11. “Kids want feedback whenever they do something.” 
+12. “Children take things literally. Avoid using words with multiple meanings.” 
+13. “Do not try to teach every time.” 
+14. “Children are quick to learn the wrong thing. The undo process is often difficult.”
 
 ### Moodboard kids UI/UX
 img
