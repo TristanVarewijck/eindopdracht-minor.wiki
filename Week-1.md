@@ -57,7 +57,7 @@ Research Chatbots
 Moodboard Chatbots
 
 
-Research kinderUI
+### Research kinderUI
 Bronnen: <br>
 https://bootcamp.uxdesign.cc/designing-interfaces-for-kids-75516e9d91d7 <br>
 https://uxmag.com/articles/ux-design-for-children-how-to-create-a-product-children-will-love <br>
@@ -70,7 +70,7 @@ Hieronder staan de bevindingen die ik even wil uitlichten:
 * Example 1
 * Example 2
 
-Moodboard kinderUI
+### Moodboard kinderUI
 
 ## Chatbot Tech
 Deze bevindingen komen uit de cursus over de chatbot van deze week. 
