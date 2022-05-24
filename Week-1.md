@@ -36,10 +36,17 @@ Als laatst willen we een kijkje nemen op de onderste etage waar de kinderafdelin
 
 ## Oplevering
 De oplevering van deze week is een rond concept een design en een prototype, waarbij wij als front-enders vervolgens op kunnen door itereren. 
+
 ## Randvoorwaarden
+
+Over de randvoorwaarden van dit project hebben we nog niet gepraat deze week.  
 ## Gebruikers van het eindresultaat
 
+De gebruikers van dit eindresultaat zijn onze opdrachtgevers en heel misschien een aantal kinderen maar waarschijnlijk zullen we vanaf volgende week beginnen met het testen met kinderen.
+
 ## Relatie met andere projecten
+?
+
 ## Feedback opdrachtgever
 
 
