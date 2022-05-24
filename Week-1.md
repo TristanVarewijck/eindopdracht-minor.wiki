@@ -85,7 +85,9 @@ Hieronder staan de bevindingen die ik even wil uitlichten: <br>
 14. “Children are quick to learn the wrong thing. The undo process is often difficult.”
 
 ### Moodboard kids UI/UX
-img
+![kids-UI-moodboard](https://github.com/TristanVarewijck/eindopdracht-minor/blob/main/assets/readme/research-doelgroep-moodboard.png)
+
+Hierboven zie je een moodboard die meerdere onderzoeks punten van hierboven aankaart (niet allemaal hoor) zoals; De primaire kleuren, De vele plaatjes, Grote mascottes, weinig text met grote iconen en de makkelijke UI met veel "1 klik interacties" 
 
 ## Chatbot Tech
 Deze bevindingen komen uit de cursus over de chatbot van deze week. 
