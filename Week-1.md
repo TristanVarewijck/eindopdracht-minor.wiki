@@ -70,7 +70,8 @@ Hieronder staan de bevindingen die ik even wil uitlichten:
 * Example 1
 * Example 2
 
-### Moodboard kinderUI
+### Moodboard kids UI/UX
+img
 
 ## Chatbot Tech
 Deze bevindingen komen uit de cursus over de chatbot van deze week. 
