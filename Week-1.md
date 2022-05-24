@@ -14,7 +14,7 @@ De opdracht voor ons is dat we een digitale ervaring maken voor het overbrengen 
 
 Met een sterke UI/UX die is gefocused op kind vriendelijkheid is het mogelijk om doormiddel van een "chatbot" deze wens te vervullen. 
 
-de bijhorende "User Stories" zijn: <br>
+**de bijhorende "User Stories" zijn:** <br>
 1. Als jeugdige gebruiker van 6 wil ik op speelse wijzen leren wat een chatbot is, zodat ik deze kan gebruiken om items uit de collectie van de OBA te vinden (navigeren).
 
 1. Als jeugdige gebruiker van 6 wil ik mijn interesses aan een chatbot kunnen vertellen, zodat deze mij kan helpen een eigen collectie samen te stellen (verzamelen).
