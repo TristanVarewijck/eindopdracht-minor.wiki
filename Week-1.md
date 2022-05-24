@@ -47,6 +47,25 @@ De gebruikers van dit eindresultaat zijn onze opdrachtgevers en heel misschien e
 ## Relatie met andere projecten
 ?
 
+## Mindmaps / research
+Dit onderzoek is voorkomend uit desk-research. 
+
+Research Chatbots
+* Example 1
+* Example 2
+
+Moodboard Chatbots
+
+
+Research kinderUI
+* Example 1
+* Example 2
+
+Moodboard kinderUI
+
+## Chatbot
+Deze bevindingen komen uit de cursus over de chatbot van deze week. 
+
 ## Feedback opdrachtgever
 
 
