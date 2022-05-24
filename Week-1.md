@@ -63,8 +63,10 @@ Research kinderUI
 
 Moodboard kinderUI
 
-## Chatbot
+## Chatbot Tech
 Deze bevindingen komen uit de cursus over de chatbot van deze week. 
+
+
 
 ## Feedback opdrachtgever
 
