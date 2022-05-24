@@ -1,0 +1,43 @@
+## Contactinformatie 
+Leonore Snoek: [l.snoek@amsterdam.nl](mailto:l.snoek@amsterdam.nl)
+Fatma Genc: [f.genc@oba.nl](mailto:f.genc@oba.nl)
+
+## OBA onderzoek naar kinder apps
+
+UI kinder apps: https://drive.google.com/file/d/11H6T_vKnFOgVEC2nZplQmlyZ0JFBWLhS/view  <br>
+Code voor kinderrechten: https://codevoorkinderrechten.nl/beginsel/zet-het-belang-van-het-kind-voorop-bij-het-ontwerp/
+
+## De case
+De opdracht voor ons is dat we een digitale ervaring maken voor het overbrengen van informatie aan kinderen. Een voorbeeld van de OBA was bijvoorbeeld de NOS die niet alleen zijn nieuws op het TV overbrengt maar ook nu op apps, websites en andere multi-media. Natuurlijk is dit voor kinderen een apart voorbeeld maar de algemene opdracht is hiermee wel duidelijk. Wij moeten namelijk een digitale ervaring maken voor kinderen zodat ze zich makkelijk maar ook leuker kunnen bewegen op het "OBA Junior" platform. 
+
+Met een sterke UI/UX die is gefocused op kind vriendelijkheid is het mogelijk om doormiddel van een "chatbot" deze wens te vervullen. 
+
+de bijhorende "User Stories" zijn: <br>
+1. Als jeugdige gebruiker van 6 wil ik op speelse wijzen leren wat een chatbot is, zodat ik deze kan gebruiken om items uit de collectie van de OBA te vinden (navigeren).
+
+1. Als jeugdige gebruiker van 6 wil ik mijn interesses aan een chatbot kunnen vertellen, zodat deze mij kan helpen een eigen collectie samen te stellen (verzamelen).
+
+1. Als jeugdige gebruiker van 6 wil ik, samen met mijn moeder en/of vader, aan de hand van het stellen van vragen aan de chatbot, kinderboeken uit de collectie van de OBA vinden, zodat we die samen kunnen gaan lenen.
+
+## Aanleiding
+De aanleiding voor dit project is volgens de OBA, dat ze hebben ervaren dat kinderen (zonder ouder) het lastig vinden om zich de bewegen op eht OBA junior platform. Ze willen de digitale ervaring die ze nu al hebben met dit platform opkrikken doormiddel van een chatbot waar kinderen met "lol" zich makkelijker en vrijer op dit platform kunnen bewegen. 
+
+## De doelgroep
+De doelgroep van dit project zijn voglens de OBA kinderen van 6 t/m 7 jaar. (volgens school is dit 4 t/m 8) 
+
+## Doelstelling
+De doelstelling van dit project is om er achter te komen wat de opdrachtgevers van de OBA een goed concept vinden en of ze het idee wat wij voor hun hebben aansluit op hun doelen. Ook willen we er achter komen of het prototype die wij gaan laten zien doelbewust is. 
+
+Ook willen we deze week de cursus over de chatbot volgen en zo snel mogelijk leren begrijpen hoe de techniek van zo een chatbot werkt zodat wij zo snel mogelijk kunnen gaan prototypen. 
+
+Als laatst willen we een kijkje nemen op de onderste etage waar de kinderafdeling zit en daar wat field-research doen om te kijken hoe kinderen nu met de computer en platform omgaan. 
+
+## Oplevering
+De oplevering van deze week is een rond concept een design en een prototype, waarbij wij als front-enders vervolgens op kunnen door itereren. 
+## Randvoorwaarden
+## Gebruikers van het eindresultaat
+
+## Relatie met andere projecten
+## Feedback opdrachtgever
+
+
