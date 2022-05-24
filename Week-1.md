@@ -58,6 +58,15 @@ Moodboard Chatbots
 
 
 Research kinderUI
+Bronnen: <br>
+https://bootcamp.uxdesign.cc/designing-interfaces-for-kids-75516e9d91d7 <br>
+https://uxmag.com/articles/ux-design-for-children-how-to-create-a-product-children-will-love <br>
+https://www.smashingmagazine.com/2015/08/designing-web-interfaces-for-kids/ <br>
+https://uxstudioteam.com/ux-blog/design-for-kids/ <br>
+https://uxplanet.org/10-things-to-consider-when-designing-for-children-ad40f751df73 <br>
+
+Hieronder staan de bevindingen die ik even wil uitlichten:
+
 * Example 1
 * Example 2
 
