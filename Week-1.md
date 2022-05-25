@@ -55,6 +55,8 @@ Research Chatbots
 * Example 2
 
 Moodboard Chatbots
+![Chatbot-moodboard](https://github.com/TristanVarewijck/eindopdracht-minor/blob/main/assets/readme/research-doelgroep-moodboard.png)
+
 
 
 ### Research kinderUI
