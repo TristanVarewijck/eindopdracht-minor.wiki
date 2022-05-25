@@ -95,7 +95,10 @@ Hierboven zie je een moodboard die meerdere onderzoeks punten van hierboven aank
 Deze bevindingen komen uit de cursus over de chatbot van deze week. 
 
 
-
 ## Feedback opdrachtgever
+
+# Bezoek 1: De voorhoede
+
+Naast dat we naar de OBA zijn geweest hebben we in de eerste week ook een bezoekje gebracht aan de Voorhoede in Amsterdam. 
 
 
