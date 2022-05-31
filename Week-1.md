@@ -57,8 +57,6 @@ Research Chatbots
 Moodboard Chatbots
 ![Chatbot-moodboard](https://github.com/TristanVarewijck/eindopdracht-minor/blob/main/assets/readme/research-chatbots-options-moodboard.png)
 
-
-
 ### Research kinderUI
 Bronnen: <br>
 https://bootcamp.uxdesign.cc/designing-interfaces-for-kids-75516e9d91d7 <br>
@@ -100,5 +98,6 @@ Deze bevindingen komen uit de cursus over de chatbot van deze week.
 # Bezoek 1: De voorhoede
 
 Naast dat we naar de OBA zijn geweest hebben we in de eerste week ook een bezoekje gebracht aan de Voorhoede in Amsterdam. 
+Dit was best leerzaam en interressant, omdat je hierdoor echt een inkeekje kreeg van hoe bedrijven in deze tak te werk gaan. Wat ik persoonlijk minder vond is de opdrachten die zij doen die trekken mij niet echt aan ik wil namelijk een kant op die iets creatiever is en niet perse alleen statische websites gemaakt op wordpress. 
 
 
