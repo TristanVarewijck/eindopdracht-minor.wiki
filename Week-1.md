@@ -93,7 +93,12 @@ Hierboven zie je een moodboard die meerdere onderzoeks punten van hierboven aank
 Deze bevindingen komen uit de cursus over de chatbot van deze week. 
 
 
-## Feedback opdrachtgever
+
+## First prototype
+
+Het eerste prototype is; 
+
+## Feedback opdrachtgever /
 
 # Bezoek 1: De voorhoede
 
