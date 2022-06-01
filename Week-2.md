@@ -95,12 +95,30 @@ die uit de natuur komen.
 
 Bevindingen uit de chatbot cursus van de OBA. 
 
-* Een chat bot is AI gedreven computerprogramma, dat op een interactieve-manier een gesprek-simuleert met een gebruiker om zijn of haar doel te bereiken. 
+Een chat bot is AI gedreven computerprogramma, dat op een interactieve-manier een gesprek-simuleert met een gebruiker om zijn of haar doel te bereiken. 
 
-* Soorten chatbots - 
-  Werkvoorbereider: Gegevens opvragen | Type vraag vaststellen
-  Conversationele FAQ: Vragen beantwoorden | Informatie verstrekken
-  Transactionele dialogen: Begeleiden van reservering | Het opvragen van pakketstatus
+#### Soorten chatbots - 
+* Werkvoorbereider: Gegevens opvragen | Type vraag vaststellen
+* Conversationele FAQ: Vragen beantwoorden | Informatie verstrekken
+* Transactionele dialogen: Begeleiden van reservering | Het opvragen van pakketstatus
+
+#### Hoe werkt het taalmodel? 
+* Iedere chatbot krijgt een taalmodel met vaste onderwerpen. 
+
+#### Hoe werkt een chatbot? 
+* Herkenning van berichten op basis van Natural Language Understanding --> Antwoord generatie op basis van gemaakte dialogen. 
+* Een conversatie is gebaseerd op "turns" omstebeurt antwoorden. 
+* Een chatbot heeft een doel nodig.. wat wil de chatbot bereiken? 
+* Entiteit een stukje informatie dat nodig is om de vraag te kunnen beantwoorden. 
+* Een response is al bepaald met een set van antwoorden als er geen geschikt antwoordt is kan de chatbot een oplossing hiervoor zoeken (door 
+  verwijzen etc)
+* NLC (bot naar mens) - Een bericht van chatbot op een menselijke manier. 
+* Chatbot flow: Utterance (bericht) --> Intent (doel) --> Entities (response)
+
+#### Mijn chatbot case
+* 
+
+
 
 
 
