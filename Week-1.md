@@ -55,7 +55,7 @@ Research Chatbots
 * Example 2
 
 Moodboard Chatbots
-![Chatbot-moodboard](https://github.com/TristanVarewijck/eindopdracht-minor/blob/main/assets/readme/research-chatbots-options-moodboard.png)
+![Chatbot-moodboard](https://github.com/TristanVarewijck/eindopdracht-minor/blob/main/public/assets/readme/research-chatbots-options-moodboard.png)
 
 ### Research kinderUI
 Bronnen: <br>
@@ -85,7 +85,7 @@ Hieronder staan de bevindingen die ik even wil uitlichten: <br>
 14. “Children are quick to learn the wrong thing. The undo process is often difficult.”
 
 ### Moodboard kids UI/UX
-![kids-UI-moodboard](https://github.com/TristanVarewijck/eindopdracht-minor/blob/main/assets/readme/research-doelgroep-moodboard.png)
+![kids-UI-moodboard](https://github.com/TristanVarewijck/eindopdracht-minor/blob/main/public/assets/readme/research-doelgroep-moodboard.png)
 
 Hierboven zie je een moodboard die meerdere onderzoeks punten van hierboven aankaart (niet allemaal hoor) zoals; De primaire kleuren, De vele plaatjes, Grote mascottes, weinig text met grote iconen, de makkelijke UI met veel "1 klik interacties" en de vele elementen die uit de natuur komen.  
 
