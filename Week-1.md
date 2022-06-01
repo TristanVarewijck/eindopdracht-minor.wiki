@@ -93,7 +93,6 @@ Hierboven zie je een moodboard die meerdere onderzoeks punten van hierboven aank
 Deze bevindingen komen uit de cursus over de chatbot van deze week. 
 
 
-
 ## First prototype
 
 Het eerste prototype is; 
