@@ -100,6 +100,14 @@ Het eerste prototype is;
 
 ## Feedback opdrachtgever /
 
+De opdrachtgever vind het eerste concept een leuk idee en ook goed om een redesign te maken van de huidige website, ze vonden ook de abstractie goed, ze denken dat dit goed kan werken voor kinderen door ze niet teveel keuze te geven. Tips zijn het verder werken van de chatbot en meer groepen aan producten maken inplaats van alleen: "boeken" & "films"
+
+
+Feedback komt neer op: 
+- Kleuren pallete van het logo 
+- Catogorieëren - beter
+- Persoonlijk maken doormiddel van keuzes. 
+
 # Bezoek 1: De voorhoede
 
 Naast dat we naar de OBA zijn geweest hebben we in de eerste week ook een bezoekje gebracht aan de Voorhoede in Amsterdam. 
