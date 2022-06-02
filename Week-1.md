@@ -89,23 +89,6 @@ Hieronder staan de bevindingen die ik even wil uitlichten: <br>
 
 Hierboven zie je een moodboard die meerdere onderzoeks punten van hierboven aankaart (niet allemaal hoor) zoals; De primaire kleuren, De vele plaatjes, Grote mascottes, weinig text met grote iconen, de makkelijke UI met veel "1 klik interacties" en de vele elementen die uit de natuur komen.  
 
-## Chatbot Tech
-Deze bevindingen komen uit de cursus over de chatbot van deze week. 
-
-
-## First prototype
-
-Het eerste prototype is; 
-
-## Feedback opdrachtgever /
-
-De opdrachtgever vind het eerste concept een leuk idee en ook goed om een redesign te maken van de huidige website, ze vonden ook de abstractie goed, ze denken dat dit goed kan werken voor kinderen door ze niet teveel keuze te geven. Tips zijn het verder werken van de chatbot en meer groepen aan producten maken inplaats van alleen: "boeken" & "films"
-
-
-Feedback komt neer op: 
-- Kleuren pallete van het logo 
-- Catogorieëren - beter
-- Persoonlijk maken doormiddel van keuzes. 
 
 # Bezoek 1: De voorhoede
 
