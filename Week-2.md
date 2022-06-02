@@ -115,12 +115,8 @@ Een chat bot is AI gedreven computerprogramma, dat op een interactieve-manier ee
 * NLC (bot naar mens) - Een bericht van chatbot op een menselijke manier. 
 * Chatbot flow: Utterance (bericht) --> Intent (doel) --> Entities (response)
 
-#### Mijn chatbot case
-* 
-
-
-
-
+## Chatbot Tech
+Deze bevindingen komen uit de cursus over de chatbot van deze week. 
 
 
 ## First prototype
@@ -136,6 +132,10 @@ Feedback komt neer op:
 - Kleuren pallete van het logo 
 - Catogorieëren - beter
 - Persoonlijk maken doormiddel van keuzes. 
+
+
+
+
 
 # Bezoek 1: De voorhoede
 
